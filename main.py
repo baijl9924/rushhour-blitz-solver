@@ -182,6 +182,7 @@ def main():
       fd = posix.open(id_ + b'/' + fn, 0); b = posix.read(fd, 1 << 20); posix.close(fd)
       ofd = posix.open(od + b'/' + fn[:-3] + b'.out', fl, 420)
       posix.write(ofd, solve_bytes(b)); posix.close(ofd)
+  posix._exit(0)
 
 
 if __name__ == '__main__':
